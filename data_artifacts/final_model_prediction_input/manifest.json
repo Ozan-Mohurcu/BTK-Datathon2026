@@ -1,0 +1,24 @@
+{
+  "rows": {
+    "train": 10000,
+    "test": 10000
+  },
+  "id_column": "student_id",
+  "public_lb_used_for_weights": false,
+  "weights": {
+    "native_text_in_native_blend": 0.075,
+    "medium16_in_base_stack": 0.11964129290501636,
+    "mlp_plr_in_safe_hedge": 0.075
+  },
+  "rebuild_max_abs_difference_vs_reference_base": 2.842170943040401e-14,
+  "sources": {
+    "rich_v3": "C:\\Users\\ozanm\\Desktop\\ML Agent\\Datathon 2026\\codex\\eda_signal_hunt\\artifacts\\honest_rich_v3_tabpfn_oof.npy",
+    "native_text_catboost": "C:\\Users\\ozanm\\Desktop\\ML Agent\\Datathon 2026\\codex\\eda_signal_hunt\\artifacts\\catboost_native_text",
+    "medium16_importance100": "C:\\Users\\ozanm\\Desktop\\ML Agent\\Datathon 2026\\codex\\songun\\outputs\\tabpfn3_mediumdata16_fold_importance100\\songun_tabpfn3_mediumdata16_fold_importance100",
+    "mlp_plr_residual_seed2": "C:\\Users\\ozanm\\Desktop\\ML Agent\\Datathon 2026\\codex\\songun\\outputs\\residual_prior_neural_seedbag\\songun_residual_prior_neural_seedbag\\mlp_plr_seed2"
+  },
+  "files": {
+    "final_level1_oof.csv": "b8484cdc443998febf15e86903a501f70dd22369a51bb51ca852f514e17023aa",
+    "final_level1_test.csv": "17a190c13fd4d3cf206f5a92c8c8c75351975d9ec3c38c07b7ed9438a330011f"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "train_rows": 10000,
+  "test_rows": 10000,
+  "feature_count": 27,
+  "columns": [
+    "student_id",
+    "llm_score",
+    "hybrid_llm_overall_potential",
+    "student_llm_overall_potential",
+    "hybrid_llm_technical_depth",
+    "student_llm_technical_depth",
+    "hybrid_llm_growth_potential",
+    "student_llm_growth_potential",
+    "hybrid_llm_red_flag_risk",
+    "student_llm_red_flag_risk",
+    "hybrid_llm_communication",
+    "student_llm_communication",
+    "hybrid_llm_problem_solving",
+    "student_llm_problem_solving",
+    "claude_academic_performance",
+    "claude_technical_understanding",
+    "claude_learning_progress",
+    "claude_engagement",
+    "claude_communication",
+    "claude_problem_solving",
+    "claude_academic_risk",
+    "bert_berturk_target_pred",
+    "bert_berturk_llm_overall_potential_pred",
+    "bert_berturk_llm_technical_depth_pred",
+    "bert_berturk_llm_growth_potential_pred",
+    "bert_berturk_llm_red_flag_risk_pred",
+    "bert_berturk_llm_communication_pred",
+    "bert_berturk_llm_problem_solving_pred"
+  ],
+  "notes": {
+    "hybrid": "Direct 120B train; test is 5348 direct plus 4652 imputed by the externally validated raw-embedding rich student.",
+    "hybrid_validation": {
+      "random_external_cv_mean_mse": 29.663125843841925,
+      "tail_holdout_mean_mse": 29.892145031859283,
+      "previous_tail_holdout_mean_mse": 32.262199173693254
+    },
+    "student": "Five-fold OOF train and train-only test predictions.",
+    "claude": "Student predictions distilled from 500 Claude teacher labels.",
+    "bert": "Target-informed OOF/test stacked features from Turkish multi-task BERT."
+  }
+}

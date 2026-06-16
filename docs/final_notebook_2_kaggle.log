@@ -1,0 +1,78 @@
+[{"stream_name":"stderr","time":7.143739147,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.143842802,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.143848332,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.14385164,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.835232886,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.835302841,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.835310527,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.8353156760000005,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.988638631,"data":"train.csv -\u003e /kaggle/input/competitions/datathon-2026/train.csv\n"}
+,{"stream_name":"stdout","time":11.988728508,"data":"test_x.csv -\u003e /kaggle/input/competitions/datathon-2026/test_x.csv\n"}
+,{"stream_name":"stdout","time":12.343107027,"data":"final_extra_features_train.csv -\u003e /kaggle/input/datasets/analyticaobscura/datathon-final-extra-features/final_extra_features_train.csv\n"}
+,{"stream_name":"stdout","time":12.343145556,"data":"final_extra_features_test.csv -\u003e /kaggle/input/datasets/analyticaobscura/datathon-final-extra-features/final_extra_features_test.csv\n"}
+,{"stream_name":"stdout","time":12.343151245,"data":"final_level1_oof.csv -\u003e /kaggle/input/datasets/analyticaobscura/datathon-final-model-predictions/final_level1_oof.csv\n"}
+,{"stream_name":"stdout","time":12.343156133,"data":"final_level1_test.csv -\u003e /kaggle/input/datasets/analyticaobscura/datathon-final-model-predictions/final_level1_test.csv\n"}
+,{"stream_name":"stdout","time":12.475085761,"data":"Train/Test: (10000, 47) (10000, 46)\n"}
+,{"stream_name":"stdout","time":12.475163169,"data":"Extra features: (10000, 28) (10000, 28)\n"}
+,{"stream_name":"stdout","time":12.475170342,"data":"Level-1 package: (10000, 8) (10000, 8)\n"}
+,{"stream_name":"stdout","time":12.649929355,"data":"Input audit passed: one-to-one IDs, no missing values, and no raw target column in either external input.\n"}
+,{"stream_name":"stdout","time":16.008474958,"data":"{\n"}
+,{"stream_name":"stdout","time":16.008526376,"data":"  \"native_text_catboost\": {\n"}
+,{"stream_name":"stdout","time":16.008533773,"data":"    \"iterations\": 2200,\n"}
+,{"stream_name":"stdout","time":16.008539331,"data":"    \"learning_rate\": 0.03,\n"}
+,{"stream_name":"stdout","time":16.00854648,"data":"    \"depth\": 6,\n"}
+,{"stream_name":"stdout","time":16.008551765,"data":"    \"l2_leaf_reg\": 10.0,\n"}
+,{"stream_name":"stdout","time":16.008559181,"data":"    \"random_strength\": 0.5,\n"}
+,{"stream_name":"stdout","time":16.008564851,"data":"    \"bagging_temperature\": 1.0,\n"}
+,{"stream_name":"stdout","time":16.008570905,"data":"    \"folds\": 5,\n"}
+,{"stream_name":"stdout","time":16.008577491,"data":"    \"features\": \"native Turkish text + tabular + LLM\"\n"}
+,{"stream_name":"stdout","time":16.008584019,"data":"  },\n"}
+,{"stream_name":"stdout","time":16.008589193,"data":"  \"mediumdata_tabpfn\": {\n"}
+,{"stream_name":"stdout","time":16.008594525,"data":"    \"checkpoint\": \"tabpfn-v3-regressor-v3_20260417_mediumdata.ckpt\",\n"}
+,{"stream_name":"stdout","time":16.00860075,"data":"    \"n_estimators\": 16,\n"}
+,{"stream_name":"stdout","time":16.008625411,"data":"    \"feature_count\": 100,\n"}
+,{"stream_name":"stdout","time":16.008629797,"data":"    \"selector\": \"fold-local LightGBM gain with year-IWCV weights\",\n"}
+,{"stream_name":"stdout","time":16.008633825,"data":"    \"folds\": 5\n"}
+,{"stream_name":"stdout","time":16.008637596,"data":"  },\n"}
+,{"stream_name":"stdout","time":16.008641639,"data":"  \"residual_mlp_plr_seed2\": {\n"}
+,{"stream_name":"stdout","time":16.008646273,"data":"    \"max_epochs\": 200,\n"}
+,{"stream_name":"stdout","time":16.008650749,"data":"    \"batch_size\": 256,\n"}
+,{"stream_name":"stdout","time":16.008654393,"data":"    \"es_patience\": 20,\n"}
+,{"stream_name":"stdout","time":16.008658067,"data":"    \"module_num_emb_dim\": 24,\n"}
+,{"stream_name":"stdout","time":16.008662117,"data":"    \"module_num_emb_hidden_dim\": 48,\n"}
+,{"stream_name":"stdout","time":16.008665544,"data":"    \"module_dropout\": 0.16,\n"}
+,{"stream_name":"stdout","time":16.008669347,"data":"    \"objective\": \"target - cross-fitted structured Ridge prior\",\n"}
+,{"stream_name":"stdout","time":16.008673102,"data":"    \"folds\": 5\n"}
+,{"stream_name":"stdout","time":16.008676999,"data":"  }\n"}
+,{"stream_name":"stdout","time":16.008680606,"data":"}\n"}
+,{"stream_name":"stdout","time":16.00868437,"data":"Rich-v3 level-1 members: 18\n"}
+,{"stream_name":"stdout","time":16.008689613,"data":"['RealMLP', 'CatBoost', 'XGBoost', 'LightGBM', 'Ridge text', 'Ridge tabular', 'BERTurk', 'TabM 5K', 'EDA Formula LightGBM', 'EDA Role LightGBM', 'EDA10 TabM', 'EDA10 CatBoost', 'TabM v3 seed2 ncv4', 'TabM v3 ncv8', 'MLP-PLR v3 wide seed2', 'MLP-PLR v3 wider', 'FT-Transformer v3 seed2', 'TabPFN-v2']\n"}
+,{"stream_name":"stdout","time":16.091079307,"data":"OOF fitted weights: [0.88035873 0.11964127]\n"}
+,{"stream_name":"stdout","time":16.09112931,"data":"Frozen final weights: [0.88035871 0.11964129]\n"}
+,{"stream_name":"stdout","time":16.091133644,"data":"Base rebuild max abs difference: 4.263256414560601e-14\n"}
+,{"stream_name":"stdout","time":16.826383678,"data":"Ana model: native Rich-v3 stack + MediumData16 Importance100 TabPFN\n"}
+,{"stream_name":"stdout","time":16.826923318,"data":"Exact reproduction max abs difference: 4.263256414560601e-14\n"}
+,{"stream_name":"stdout","time":16.826937031,"data":"{\n"}
+,{"stream_name":"stdout","time":16.826941643,"data":"  \"MSE\": 71.84453927343053,\n"}
+,{"stream_name":"stdout","time":16.826945816,"data":"  \"RMSE\": 8.476115812884492,\n"}
+,{"stream_name":"stdout","time":16.82695048,"data":"  \"Year-IWCV MSE\": 81.78278150509873,\n"}
+,{"stream_name":"stdout","time":16.826954836,"data":"  \"2024-2026 MSE\": 89.9251937023562\n"}
+,{"stream_name":"stdout","time":16.826958937,"data":"}\n"}
+,{"stream_name":"stdout","time":17.426936311,"data":"Saved: /kaggle/working/submission_CODEX_NATIVE_MEDIUM16_IMPORTANCE100_HONEST.csv\n"}
+,{"stream_name":"stderr","time":20.747148365,"data":"/usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20.747199695,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.918224113,"data":"/usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.918256065,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21.673502344,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":22.066459315,"data":"[NbConvertApp] Writing 840209 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":24.96130784,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":26.061642933,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":26.061693239,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":26.062300421,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":26.062548207,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":26.062825797,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":26.063080152,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":26.0632924,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":26.063604703,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":26.063956498,"data":"[NbConvertApp] Writing 431679 bytes to __results__.html\n"}
+]
